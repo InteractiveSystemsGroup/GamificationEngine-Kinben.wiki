@@ -109,7 +109,7 @@ If Jane want to have an avatar the next line can be used. For this the previousl
 
 `PUT`
 
-`/player/1/attributes/?id=1&attribute=avatar&value=https://www.testpath.jpg&apiKey=24bc004f-08ef-413d-988f-b2ca8cc39936`
+`/player/1/attributes/?attribute=avatar&value=https://www.testpath.jpg&apiKey=24bc004f-08ef-413d-988f-b2ca8cc39936`
 
 <table>
     <tr>
