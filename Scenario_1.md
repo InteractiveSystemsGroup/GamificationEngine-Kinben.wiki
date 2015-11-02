@@ -4,7 +4,7 @@ Jane Smith and Max Power are two employees of different departments. Jane works 
 
 ###Account
 
-  Example: Creating an Account for John Doe with the e-mail address _EnjoyableWork@example.com_ and the password 123456.
+Creating an Account for John Doe with the e-mail address _EnjoyableWork@example.com_ and the password 123456.
 
 `POST `
 
@@ -37,7 +37,7 @@ The parameters “firstName” and “lastName” can be changed with the follow
 
 ###Organisation
 
-  Example: To create the organisation the e-mail address and account’s password of John Doe are required for authorisation.
+To create the organisation the e-mail address and account’s password of John Doe are required for authorisation.
 
 `POST `
 
@@ -61,7 +61,7 @@ The parameters “firstName” and “lastName” can be changed with the follow
 </table>
 
 ###Roles
-Example: Because John Doe is a manager of the company and Jane Smith is a member of the company’s administration secretary team there can be created two roles “manager” and “administration secretary” as an example for a specific group of employees. Another possibility would be to create one role for each department. Additionally for Max can also be the role “programmer” created.
+Because John Doe is a manager of the company and Jane Smith is a member of the company’s administration secretary team there can be created two roles “manager” and “administration secretary” as an example for a specific group of employees. Another possibility would be to create one role for each department. Additionally for Max can also be the role “programmer” created.
 
 `POST`
 
@@ -93,7 +93,7 @@ Example: Because John Doe is a manager of the company and Jane Smith is a member
 
 
 ###Player
-Example: Jane and Max are two employees of the same organisation and represent two players in the gamification application. To create a player for Jane with Jane’s nickname “Sunny” and the role “2” (administration secretary) you can use the first request. Max’s nickname in the second request is “Superman” and the role “3” (programmer).
+Jane and Max are two employees of the same organisation and represent two players in the gamification application. To create a player for Jane with Jane’s nickname “Sunny” and the role “2” (administration secretary) you can use the first request. Max’s nickname in the second request is “Superman” and the role “3” (programmer).
 
 `POST`
 
