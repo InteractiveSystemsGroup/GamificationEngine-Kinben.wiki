@@ -1,4 +1,4 @@
-#Scenario 1: 
+#Scenario 1: Creating an Account, Organisation, Roles, a Player and a PlayerGroup
 John Doe decides to use Kinben to develop the gamification application. So he needs an account and he has to register the company name to connect it with this account. 
 Jane Smith and Max Power are two employees of different departments. Jane works as a secretary’s office while Max is part of the programmer department. In this section is shown how an account and organisation is created. Furthermore two players are created and assigned to a group. 
 
