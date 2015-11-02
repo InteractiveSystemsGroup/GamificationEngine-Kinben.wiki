@@ -19,6 +19,3 @@ This Wiki will consider the first steps with the gamification engine Kinben. Fir
  * Making a Bid
 6. Give Presents to colleagues
 7. Donate coins for a real event
-
-
-
