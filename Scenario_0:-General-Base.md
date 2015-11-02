@@ -8,4 +8,4 @@ Otherwise if you wish to test the gamification engine now you can use also the f
 
 http://wildfly.dev.iui.interactivesystems.info/gamificationengine
 
-The following section are based upon the following scenario: One manager of the company EnjoyableWork, John Doe,  wants his employees to work with a new application to gamify operating processes and everyday tasks like taking out the trash or keeping the sweetness reserve up-to-date. 
+The base upon the following scenario is: One manager of the company EnjoyableWork, John Doe, wants his employees to work with a new application to gamify operating processes and everyday tasks like taking out the trash or keeping the sweetness reserve up-to-date. 
