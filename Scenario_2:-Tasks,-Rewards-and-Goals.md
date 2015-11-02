@@ -118,3 +118,108 @@ Example: With the first request a reward with 1000 points is created, this can b
         <td>The API key which was generated for the organisation.</td>
     </tr>
 </table>
+
+###GoalRule
+Example: For every goal a rule is needed to define when a goal is completed. For this in the first request a taskrule is created by defining with a DoAllTasksRule that both tasks take out the trash (task id: 1) and clear out the dishwasher (task id 2) have to be done to fulfil the goal. The second request creates a pointsrule which is fulfilled as soon as the player reachs the amount of given points.
+
+`POST`
+
+`1.`
+
+`/rule/task?type=DoAllTasksRule&name=Clean+the+kitchen&description=Take+out+the+trash+as+well+as+clear+out+the+dishwasher+to+tidy+up+the+kitchen.+Thank+you+very+much!&tasks=1,2&apiKey=24bc004f-08ef-413d-988f-b2ca8cc39936`
+
+<table>
+    <tr>
+        <td><b>Parameter</b></td>
+        <td><b>Purpose</b></td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>Represents the type of a task rule. This can be DoAllTaskRule or DoAnyTasksRule. To fulfill DoAllTaskRule every task has to be completed, for DoAnyTasksRule only one task.</td>
+    </tr><tr>
+        <td>name</td>
+        <td>The name of the rule.</td>
+    </tr>
+    <tr>
+        <td>[description]</td>
+        <td>A detailed description for the rule.</tr>
+    <tr>
+        <td>tasks</td>
+        <td>The id of the tasks which have to be completed to fulfill the rule.</td>
+    </tr>
+        <td>apiKey</td>
+        <td>The API key which was generated for the organisation.</td>
+    </tr>
+</table>
+
+`2.`
+
+`/rule/point?name=200+Points&description=Reach+200+points+to+fulfil+the+goal&points=200&apiKey=24bc004f-08ef-413d-988f-b2ca8cc39936`
+
+<table>
+    <tr>
+        <td><b>Parameter</b></td>
+        <td><b>Purpose</b></td>
+    </tr>
+    <tr>
+        <td>name</td>
+        <td>The name of the rule.</td>
+    </tr>
+    <tr>
+        <td>[description]</td>
+        <td>A detailed description for the rule.</tr>
+    <tr>
+        <td>points</td>
+        <td>The amount of points which should be reached.</td>
+    </tr>
+        <td>apiKey</td>
+        <td>The API key which was generated for the organisation.</td>
+    </tr>
+</table>
+
+###Goal
+Example: A Goal can comprise one or several tasks. To create a goal “Angel of cleanliness” for the two tasks take out the trash (task id: 1) and clear out the dishwasher (task id 2) the id of the former created Goalrule is needed as well as the ids of rewards which can be earned when the goal is completed. These goal would be an example for not a goal that can be accomplished by a group.
+
+`POST`
+
+`1.`
+
+`/goal/?name=Angel+of+cleanliness&repeatable=true&ruleId=1&rewardIds=1,2&roleIds=1,2,3&groupGoal=false&apiKey=24bc004f-08ef-413d-988f-b2ca8cc39936`
+
+`2.`
+
+`/goal/?name=Angel+of+cleanliness&repeatable=true&ruleId=1&rewardIds=1,2&roleIds=1,2,3&groupGoal=false&apiKey=24bc004f-08ef-413d-988f-b2ca8cc39936`
+
+<table>
+    <tr>
+        <td><b>Parameter</b></td>
+        <td><b>Purpose</b></td>
+    </tr>
+    <tr>
+        <td>name</td>
+        <td>The name of the goal.</td>
+    </tr>
+    <tr>
+        <td>[repreatable]</td>
+        <td>This parameters states if a goal can be fulfilled more than one time.</tr>
+    <tr>
+        <td>ruleId</td>
+        <td>The rule which has to be fulfilled to reach the goal.</td>
+    </tr>
+<tr>
+        <td>rewardIds</td>
+        <td>All rewards which can be obtained when all tasks of the goal are fulfilled.</td>
+    </tr>
+<tr>
+        <td>[roleIds]</td>
+        <td>Only players with one appropriate role can fulfill the goal and get its rewards.</td>
+    </tr>
+    <tr>
+        <td>[groupGoal]</td>
+        <td>Defines if a goal can be completed by a group. The default value is false.</td>
+    </tr>
+  <tr>
+        <td>apiKey</td>
+        <td>The API key which was generated for the organisation.</td>
+    </tr>
+</table>
