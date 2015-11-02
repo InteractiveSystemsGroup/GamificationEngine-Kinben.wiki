@@ -92,7 +92,7 @@ Example: Because John Doe is a manager of the company and Jane Smith is a member
 </table>
 
 
-###PLAYER
+###Player
 Example: Jane and Max are two employees of the same organisation and represent two players in the gamification application. To create a player for Jane with Jane’s nickname “Sunny” and the role “2” (administration secretary) you can use the first request. Max’s nickname in the second request is “Superman” and the role “3” (programmer).
 
 `POST`
@@ -138,7 +138,7 @@ If Jane want to have an avatar the next line can be used. For this the previousl
     </tr>
 </table>
 
-###PLAYERGROUP
+###PlayerGroup
 Jane and Max can be assigned to a group “Employees” by using their Ids 1 and 2 with the following first request. John’s group “Managers” is created with the second request and his player id 3. Assume, Amber,  another member of the administration secretary, has the player id “4” and can be also added to the group “Employee” with the second request.
 
 `POST`
