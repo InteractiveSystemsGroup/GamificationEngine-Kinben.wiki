@@ -4,7 +4,7 @@ Jane Smith and Max Power are two employees of different departments. Jane works 
 
 ###Account
 
-  Example: Creating an Account for John Doe with the e-mail address EnjoyableWork@example.com and the password 123456.
+  Example: Creating an Account for John Doe with the e-mail address _EnjoyableWork@example.com_ and the password 123456.
 
 `POST `
 
