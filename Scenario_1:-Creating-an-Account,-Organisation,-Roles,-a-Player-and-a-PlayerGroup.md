@@ -1,10 +1,10 @@
 #Scenario 1: Creating an Account, Organisation, Roles, a Player and a PlayerGroup
-The manager John Doe decides to use Kinben to develop the gamification application. So he needs an account and he has to register the company name to connect it with this account.
-Jane Smith and Max Power are two employees of different departments. Jane works as a secretary’s office while Max is part of the programmer department. In this section is shown how an account and organisation is created. Furthermore two players are created and assigned to a group. 
+The manager John Doe decides to use Kinben to develop the gamification application. So he needs an account and he has to register the company name to connect it with this account. 
+Jane Smith and Max Power are two employees of different departments. Jane works as a secretary’s office while Max is part of the programmer department, so they can have different roles. In this section is shown how an account and organisation is created and connected. Furthermore two players are created for Jane and Max and assigned to a group. 
 
 ###Account
 
-Creating an Account for John Doe with the e-mail address _EnjoyableWork@example.com_ and the password 123456.
+Creating an Account for John Doe with the e-mail address _EnjoyableWork[at]example.com_ and the password 123456.
 
 `POST `
 
@@ -61,7 +61,7 @@ To create the organisation the e-mail address and account’s password of John D
 </table>
 
 ###Roles
-Because John Doe is a manager of the company and Jane Smith is a member of the company’s administration secretary team there can be created two roles “manager” and “administration secretary” as an example for a specific group of employees. Another possibility would be to create one role for each department. Additionally for Max can also be the role “programmer” created.
+Because John Doe is a manager of the company and Jane Smith is a member of the company’s administration secretary team there can be created two roles “manager” and “administration secretary” as an example for a specific group of employees. Another possibility is to create one role for each department. Additionally for Max can also be the role “programmer” created.
 
 `POST`
 
@@ -105,7 +105,7 @@ Jane and Max are two employees of the same organisation and represent two player
 
 `/player/?nickname=Superman&password=3456&reference=Max+Power&roleIds=3&apiKey=24bc004f-08ef-413d-988f-b2ca8cc39936`
 
-If Jane wants to have an avatar the next line can be used. For this the previously returned id “1” of Jane’s player profile is needed. 
+If Jane wants to have an avatar the next line can be used. For this request the previously returned id “1” of Jane’s player profile is needed. 
 
 `PUT`
 
@@ -130,7 +130,7 @@ If Jane wants to have an avatar the next line can be used. For this the previous
     </tr>
  <tr>
         <td>roleIds</td>
-        <td>All ids of roles a player has in the organisation.</td>
+        <td>All ids of roles a player has in the organisation separated by commas.</td>
     </tr>
     <tr>
         <td>apiKey</td>
@@ -139,7 +139,7 @@ If Jane wants to have an avatar the next line can be used. For this the previous
 </table>
 
 ###PlayerGroup
-Jane and Max can be assigned to a group “Employees” by using their Ids 1 and 2 with the following first request. John’s group “Managers” is created with the second request and his player id 3. Assume, Amber,  another member of the administration secretary, has the player id “4” and can be also added to the group “Employee” with the second request.
+Jane and Max can be assigned to a group “Employees” by using their ids “1” and “2” with the following first request. John’s group “Managers” is created with the second request and his player id “3”. Assume, Amber,  another member of the administration secretary, has the player id “4” and can be also added to the group “Employee” with the second request.
 
 `POST`
 
@@ -171,7 +171,7 @@ Jane and Max can be assigned to a group “Employees” by using their Ids 1 and
     </tr>
  <tr>
         <td>roleIds</td>
-        <td>All ids of roles a player has in the organisation.</td>
+        <td>All ids of roles a player has in the organisation separated by commas.</td>
     </tr>
     <tr>
         <td>apiKey</td>
