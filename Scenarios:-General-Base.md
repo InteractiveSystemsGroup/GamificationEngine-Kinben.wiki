@@ -1,6 +1,6 @@
 #Scenarios: General Base
-The following scenarios describe some examples to send queries and give a hint for their order. In the following we will not state the full URI. We assume you will prefix all your requests with appropriate scheme, typically http, the domain, eventually a port and also your context path.
-In the following steps, the account, the organisation and its associated API key are those, which were created in the first one. Let’s assume that the API Key “_24bc004f-08ef-413d-988f-b2ca8cc39936_” was returned aterwards the creation of the organisation.
+The following scenarios describe some examples to send queries and give a hint for their order. In the following scenarios we will not state the full URI. We assume you will prefix all your requests with appropriate scheme, typically http, the domain, eventually a port and also your context path.
+In the following steps, the account, the organisation and its associated API key are those, which were created in the first scenario. Let’s assume that the API Key “_24bc004f-08ef-413d-988f-b2ca8cc39936_” was returned afterwards the creation of the organisation.
 
 Eg.: `http://localhost:8080/gamification_engine`
 
