@@ -1,2 +1,4 @@
 #7. Donate coins for a real event
 A donation stands for a real world purpose. This could be for example a real donation for a charitable purpose or an event for the organisation’s employees like the arrangement for the company party or purchasing a new coffee machine. When a donation is created, players can pool coins for a certain amount and the connected purpose if she/he has enough coins. If the required amount is reached, the goal is reached and the purpose can be implemented by the responsible manager.
+
+[[Scenario_5|Scenario_5: Call for Donations]] shows a possibility how such an call for donations could be used.
