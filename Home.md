@@ -18,7 +18,7 @@ This Wiki will consider the first steps with the gamification engine Kinben. Fir
  * [[Offer|Marketplace]]
  * [[Making a Bid|Marketplace]]
 6. [[Give Presents to colleagues|Presents]]
-7. [[Donate coins for a real event|DonationCall]]
+7. [[Donate coins for a real event|Call for Donations]]
 
 Some scenarios to show some examples for possible queries:
  * [[Scenarios: General Base|Scenarios: General Base]]  
