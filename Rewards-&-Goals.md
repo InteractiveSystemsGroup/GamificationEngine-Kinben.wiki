@@ -1,6 +1,6 @@
 #4. Rewards and Goals
 
-Until a player can award a reward he/she has to fulfil all tasks which are defined in the goal rule to complete a goal. In [[Scenario_2|Scenario_2: Tasks, Rewards and Goals]] some rewards, a goal rule and a goal are created exemplary.
+Until a player can award a reward he/she has to fulfil all tasks which are defined in the goal rule to complete a goal. In [[Scenario_2|Scenario_2: Tasks, Rewards and Goals]] some rewards, two different rules to complete a goal (a task rule and a pointsrule) and a goal are created exemplary.
 
 ##Rewards
 A Reward will be awarded in dependent of the goal for a group or one person after a person fulfilled a task. You can choose one or more of the following rewards for a task: A permanent reward like a badge or achievement which can be obtained only once. The other possibility is to award a volatile reward such as coins, points or a particular level which can be changed by getting for example more coins or decrease by giving a bid for an offer in the marketplace. 
