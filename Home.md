@@ -19,3 +19,11 @@ This Wiki will consider the first steps with the gamification engine Kinben. Fir
  * [[Making a Bid|Marketplace]]
 6. [[Give Presents to colleagues|Presents]]
 7. [[Donate coins for a real event|DonationCall]]
+
+Some scenarios to show some examples for possible queries:
+ * [[Scenarios: General Base|Scenarios: General Base]]  
+ * [[Scenario_1: Creating an Account, Organisation, Roles, a Player and a PlayerGroup|Scenario_1: Creating an Account, Organisation, Roles, a Player and a PlayerGroup]]
+ * [[Scenario_2: Tasks, Rewards and Goals|Scenario_2: Tasks, Rewards and Goals]]
+ * [[Scenario_3: The Marketplace|Scenario_3: The Marketplace]]
+ * [[Scenario_4: Presents|Scenario_4: Presents]]
+ * [[Scenario_5: Call for Donations|Scenario_5: Call for Donations]]
