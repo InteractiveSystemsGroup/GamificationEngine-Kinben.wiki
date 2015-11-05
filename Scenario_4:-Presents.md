@@ -2,7 +2,7 @@
 Presents can be used to please colleagues respectively other players in the gamification application. For example Jane wants to send Max a little message to thank him for helping with a little computer problem. She can decide to send him a little text message or a message with an image like a picture of her working computer.
  
 ###Create a Present
-Example: Before Jane can send the present to Max she has to create it. In the first request she creates a little thank to Max with a text message. The second request shows the possibility for message with an image by using a fictitious path for the image. In the next step this present is sent to Max by defining him as a receiver of the present (player Id “2”).
+Example: Before Jane can send the present to Max she has to create it. In the first request she creates a little thank to Max with a text message. The second request shows the possibility for message with an image by using a fictitious path for the image. In the next step this present is sent to Max by defining him as a receiver of the present (player id “2”).
 
 `POST`
 
