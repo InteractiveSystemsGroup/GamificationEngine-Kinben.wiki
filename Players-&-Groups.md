@@ -1,6 +1,8 @@
 #2. Players and Groups
 Every person who participate in the gamification application represents a player. At ideal case all roles, a player should has are created before the player. So in the first section roles are considered and afterwards players and afterwards a group of players. 
 
+In [[Scenario_1|Scenario_1: Creating an Account, Organisation, Roles, a Player and a PlayerGroup]] roles, players and a group of players is creadted exemplary.
+
 ##Roles for players
 A role describes which members of your organisation will be allowed to fulfil a particular task and get its rewards or to see particular elements in the marketplace. Each Player can have many different roles such as a role for his occupation or the department in which he works. But the roles can also be a part of an invented role system that isn’t oriented towards the work context. All roles are specific to the respective created organisation. Ancillary creating and deleting, either all roles of a specific organisation or with a given id the associated role can be gotten. The name of one role can also be changed at a later point of time.
 
