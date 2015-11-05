@@ -2,7 +2,7 @@
 The manager John Doe wants to organise the company’s Christmas celebration and thinks about the location. The celebration can take place at a more expensive restaurant with a nice ambiente or at a considerable cheaper location. To motivate the employees to be productive so they can earn the more expensive location he creates a Call for Donations. So each player in the gamification application can donate already earned coins to reach a given amount. If this amount is reached the purpose of the call for donations is implemented by the responsive manager, in this case John Doe.
 Another possibility is to create a call for donations for a charitable organisation. So every player can donate some of her/his coins until the given amount. If this amount is reached the responsible manager can donate a real donation to the charitable organisation perhaps in a similar extent like the call for donations.
 
-#CRreate a Donation
+#Crreate a Donation
 Example: The manager John Doe creates a call for donations named “Christmas Celebration” with a goal of 5000 coins. To reach this amount of coins all employees have to be productive.
 
 `POST`
@@ -30,7 +30,7 @@ Example: The manager John Doe creates a call for donations named “Christmas Ce
 </table>
 
 ###Donate Coins
-Example: Jane (player id “1”) has earned some points and wants to donate 20 of her account for the Christmas celebration and 40 coins for the charitable organisation. With the first request 20 coins are spent for the first call for donations and with the second one the certain amount for the charitable organisation.
+Example: Jane (player id “1”) has earned some points and wants to donate 20 of her account for the Christmas celebration (id “1”) and 40 coins for the charitable organisation (id “2”). With the first request 20 coins are spent for the first call for donations and with the second one the certain amount for the charitable organisation.
 
 `POST`
 
