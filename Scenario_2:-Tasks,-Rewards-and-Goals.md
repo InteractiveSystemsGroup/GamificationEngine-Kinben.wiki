@@ -1,10 +1,10 @@
 #Scenario 2: Tasks, Rewards and Goals
-John Doe wants to motivate his employees to keep clean the kitchen in the company. For this he decides to create some tasks: Take out the trash, dispose out of date food of the fridge, keep clean the kitchen worktop and clear out the dishwasher regularly. All these tasks can be set tradeable so that every of these tasks can put on the marketplace. Attention has to be paid to the point that John has also to indicate who is allowed to do this task. Some or only one tasks can be connected to a goal so that the player who completes the goal can earn the associated rewards for it. 
+The manager John Doe wants to motivate his employees to keep clean the kitchen in the company. For this he decides to create some tasks: Take out the trash, dispose out of date food of the fridge, keep clean the kitchen worktop and clear out the dishwasher regularly. All these tasks can be set tradeable so that every of these tasks can be put on the marketplace. Attention has to be paid to the point that John has also to indicate who is allowed to do this task. Some or only one task can be connected to a goal so that the player who completes the goal can earn the associated rewards for it.
 
 So in the first example two tasks are created, afterwards two rewards and a goal to which these two tasks are associated.
 
 ###Task
-Example: To create a task for taking out the trash the first request can be used. Because this task can be offered on the marketplace the parameter tradeable is set to true. Furthermore to indicate which roles are allowed to fulfl this task the ids of former created roles can be use: 1 (manager), 2 (administration secretary), 3 (programmer). With the same roles the second request can be used to create a task for clear out the dishwasher.
+Example: To create a task for taking out the trash the first request can be used. Because this task can be offered on the marketplace the parameter tradeable is set to true. Furthermore to indicate which roles are allowed to fulfil this task the ids of former created roles can be used: “1” (manager), “2” (administration secretary) and “3” (programmer). With the same roles the second request can be used to create a task for clearing out the dishwasher.
 
 `POST`
 
@@ -33,7 +33,7 @@ Example: To create a task for taking out the trash the first request can be used
     </tr>
      <tr>
         <td>roleIds</td>
-        <td>The task can be completed by players who have one of the declared roles.</td>
+        <td>The task can be completed by players who have one of the declared roles separated by commas.</td>
     </tr>
     <tr>
         <td>apiKey</td>
@@ -43,7 +43,7 @@ Example: To create a task for taking out the trash the first request can be used
 
 
 ###Complete a task
-Example: If Max (with player id 2) takes out the trash and completes the Task (id 1) the following request can be done. The date and time when the task was finished is also needed.
+Example: If Max (with player id “2”) takes out the trash and completes the Task (id “1”) the following request can be done. The date and time when the task was finished is also needed.
 
 `POST`
 
@@ -78,7 +78,7 @@ To get all possible types for a reward the following request can be used:
 
 `/reward/types?apiKey=24bc004f-08ef-413d-988f-b2ca8cc39936`
 
-Example: With the first request a reward with 1000 points is created, this can be also done with coins by using “Coins” as the parameter type instead of “Points”. The second request is used to create a badge which can be earned only once.
+Example: With the first request a reward with 1000 points is created, this can be also done with coins by using “Coins” as the parameter type instead of “Points”. The second request is used to create a badge with the name Master of Housework which can be earned only once.
 
 `POST`
 
@@ -120,7 +120,7 @@ Example: With the first request a reward with 1000 points is created, this can b
 </table>
 
 ###GoalRule
-Example: For every goal a rule is needed to define when a goal is completed. For this in the first request a taskrule is created by defining with a DoAllTasksRule that both tasks take out the trash (task id: 1) and clear out the dishwasher (task id 2) have to be done to fulfil the goal. The second request creates a pointsrule which is fulfilled as soon as the player reachs the amount of given points.
+Example: For every goal a rule is needed to define when a goal is completed. For this in the first request a taskrule is created by defining a DoAllTaskRule so that both tasks take out the trash (task id “1”) and clear out the dishwasher (task id “2”) have to be done to fulfil the goal. If only one of these two tasks has to be completed the parameter is _DoAnyTasksRule _instead of _DoAllTaskRule_. The second request creates a pointsrule which is fulfilled as soon as the player reaches the amount of the given 200 points. This could also be right after fulfilling a taskrule if this rule has a reward of points that helps to reach this amount.
 
 `POST`
 
@@ -178,7 +178,7 @@ Example: For every goal a rule is needed to define when a goal is completed. For
 </table>
 
 ###Goal
-Example: A Goal can comprise one or several tasks. To create a goal “Angel of cleanliness” for the two tasks take out the trash (task id: 1) and clear out the dishwasher (task id 2) the id of the former created Goalrule is needed as well as the ids of rewards which can be earned when the goal is completed. These goal would be an example for not a goal that can be accomplished by a group.
+Example: A Goal can comprise one or several tasks. To create a goal “Angel of cleanliness” for the two tasks take out the trash (task id “1”) and clear out the dishwasher (task id “2”) the id of the former created Goalrule is needed as well as the ids of rewards which can be earned when the goal is completed. This goal is an example for a goal that can’t be accomplished by a group.
 
 `POST`
 
@@ -208,11 +208,11 @@ Example: A Goal can comprise one or several tasks. To create a goal “Angel of 
     </tr>
 <tr>
         <td>rewardIds</td>
-        <td>All rewards which can be obtained when all tasks of the goal are fulfilled.</td>
+        <td>All rewards which can be obtained when all tasks of the goal are fulfilled separated by commas.</td>
     </tr>
 <tr>
         <td>[roleIds]</td>
-        <td>Only players with one appropriate role can fulfill the goal and get its rewards.</td>
+        <td>Only players with one appropriate role can fulfill the goal and get its rewards separated by commas.</td>
     </tr>
     <tr>
         <td>[groupGoal]</td>
