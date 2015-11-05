@@ -105,7 +105,7 @@ Jane and Max are two employees of the same organisation and represent two player
 
 `/player/?nickname=Superman&password=3456&reference=Max+Power&roleIds=3&apiKey=24bc004f-08ef-413d-988f-b2ca8cc39936`
 
-If Jane want to have an avatar the next line can be used. For this the previously returned id “1” of Jane’s player is needed. 
+If Jane wants to have an avatar the next line can be used. For this the previously returned id “1” of Jane’s player profile is needed. 
 
 `PUT`
 
