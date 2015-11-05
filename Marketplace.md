@@ -1,5 +1,5 @@
 #5. Marketplace
-The marketplace gives players the opportunity  to offer tasks that have to be completed by their colleagues so that they are able to fulfil those tasks and obtain the respective reward. Upon creation of a task, an initial bid in terms of coins is set, which will be obtained as additional reward. Via Bids this initial bid can be raised. To be able to create offers, a marketplace for the organisation is needed. If none exists yet, it first has to be created. 
+The marketplace gives players the opportunity  to offer tasks that have to be completed by their colleagues so that they are able to fulfil those tasks and obtain the respective reward. Upon creation of a task, an initial bid in terms of coins is set, which will be obtained as additional reward. Via Bids this initial bid can be raised. To be able to create offers, a marketplace for the organisation is needed. If none exists yet, it first has to be created. Please see [[Scenario_3|Scenario_3: The Marketplace]] for an example.
 
 ##Offer
 The purpose of an Offer is to put a task on the marketplace so it can be accomplished by colleagues. At this point of time an initial bid in terms of coins is set which is obtained by the person who completes it. The initial bid can be raised by other colleagues in order to increase the incentive of fulfilling the task.
