@@ -30,7 +30,7 @@ Example: The manager John Doe creates a call for donations named “Christmas Ce
 </table>
 
 ###Donate Coins
-Example: Jane (player id “1”) has earned some points and wants to donate 20 of her account for the Christmas celebration (id “1”) and 40 coins for the charitable organisation (id “2”). With the first request 20 coins are spent for the first call for donations and with the second one the certain amount for the charitable organisation.
+Example: Jane (player id “1”) has earned some points and wants to donate 20 of her account to the Christmas celebration (id “1”) and 40 coins to the charitable organisation (id “2”). With the first request 20 coins are spent on the first call for donations and with the second one the certain amount to the charitable organisation.
 
 `POST`
 
