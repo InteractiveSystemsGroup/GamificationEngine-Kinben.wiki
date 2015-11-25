@@ -8,7 +8,7 @@ This Wiki will consider the first steps with the gamification engine Kinben. Fir
 2. [[Players and Groups|2. Players & Groups]]
  * [[Roles for players|2. Players & Groups]]
 - [[Roles and p | https://github.com/InteractiveSystemsGroup/GamificationEngine-Kinben/wiki/2.-Players-%26-Groups#roles-for-players]]
-- [[Roles for players|2. Players & Groups#players]]
+- [[Roles for players|2. Players & Groups#roles-for-players]]
  * [[Player|2. Players & Groups]]
  * [[PlayerGroup|2. Players & Groups]]
 3. [[Tasks|3. Tasks]]
