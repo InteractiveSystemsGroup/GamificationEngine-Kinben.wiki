@@ -21,8 +21,8 @@ This Wiki will consider the first steps with the gamification engine Kinben. Fir
 7. [[Donate coins for a real event|7. Call for Donations]]
 
 Some scenarios to show some examples for possible queries:
- * [[8. Scenarios: General Base|8. Scenarios: General Base]]  
- * [[8.1 Scenario: Creating an Account, Organisation, Roles, a Player and a PlayerGroup|8.1 Scenario: Creating an Account, Organisation, Roles, a Player and a PlayerGroup]]
+ 8. [[Scenarios: General Base|8. Scenarios: General Base]]  
+ 8.1 [[8.1 Scenario: Creating an Account, Organisation, Roles, a Player and a PlayerGroup|8.1 Scenario: Creating an Account, Organisation, Roles, a Player and a PlayerGroup]]
  * [[8.2 Scenario: Tasks, Rewards and Goals|8.2 Scenario: Tasks, Rewards and Goals]]
  * [[8.3 Scenario: The Marketplace|8.3 Scenario: The Marketplace]]
  * [[8.4 Scenario: Presents|8.4 Scenario: Presents]]
