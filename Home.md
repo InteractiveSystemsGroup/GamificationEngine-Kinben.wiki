@@ -27,3 +27,6 @@ Some scenarios to show some examples for possible queries:
  * [[8.3 Scenario: The Marketplace|8.3 Scenario: The Marketplace]]
  * [[8.4 Scenario: Presents|8.4 Scenario: Presents]]
  * [[8.5 Scenario: Call for Donations|8.5 Scenario: Call for Donations]]
+
+To get more detailed information about the methods visit the [Api documentation](http://interactivesystemsgroup.github.io/GamificationEngine-Kinben/Api-documentation/index.html). 
+For more information about all classes it exists also a [Javadoc documentation](http://interactivesystemsgroup.github.io/GamificationEngine-Kinben/Javadoc/).
